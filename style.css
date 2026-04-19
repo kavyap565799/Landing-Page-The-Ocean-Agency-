@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  color:white;
+}
+.hero{
+    height: 100%;
+    width:100%;
+    background-color: rgb(0, 0, 0);
+}
+header{
+    height: 10%;
+    width:100%;
+    position: relative;
+    padding: 40px 90px;
+    
+}
+.left{
+    position: absolute;
+    height: 100%;
+
+}
+.left h1{
+    font-size: 45px;
+    line-height: 40px;
+    text-align: left;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+h1{
+    font-weight: 500;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h1 span{
+    font-weight: 260;
+    color: rgb(187, 185, 185);
+}
+.right{
+    position: absolute;
+    right:90px;
+    text-align: left;
+    
+}
+.links{
+    text-align: right;
+}
+.links  p{
+    color: rgb(255, 255, 255);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    
+}
+.links p:nth-child(6){
+    padding-bottom: 7px;
+}
+button{
+    align-items: right;;
+    padding:2px 5px;
+    font-weight:800;
+    border: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.heading{
+    width:95%;
+    margin-left:90px;
+    height:88%;
+    margin-top:30px;
+    position: relative;
+}
+
+.boxes{
+    width:100%;
+    height:calc(90%/4);
+    border-bottom: 3px solid #191919;
+    position: relative;
+}
+.boxes:nth-child(4){
+    border-bottom: none;
+}
+.boxes h1{
+    font-size: 219px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+.content1{
+    position: absolute;
+    left:60%;
+    top:20%;
+}
+.content1 p{
+    color:rgb(255, 255, 255);
+    font-size: 35px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 650;
+}
+.content1 p span{
+    color:#6D6D6D;
+    font-weight: 550;
+}
+.head1 h1{
+
+    left:30%;
+    position: absolute;
+    bottom:-16%;
+}
+.image1{
+    width:185px;
+    height: 280px;
+    background-color: red;
+    position: absolute ;
+    bottom: 0;
+    left:13%;
+}
+.image2{
+    position:relative;
+    width:220px;
+    height:356px;
+    background-color: red;
+    left:53.5%;
+    top:0;
+    border-top-right-radius: 200px;
+    border-bottom-right-radius: 200px;
+}
+.image3{
+    position:absolute;
+    width:200px;
+    height:200px;
+    border-radius:100px ;
+    left:9%;
+}
+.head2 h1{
+    position: absolute;
+    bottom:-1% ;
+}
+.head3 h1{
+    position: absolute;
+    bottom:-39px;
+
+    left: 24%;
+}
+.head3{
+    position: absolute;
+
+}
+.head4{position: absolute;
+
+bottom: 10%;}
+.head4 h1{
+    position: absolute;
+    top:0;
+    margin-top:-3%;
+    left: 6%;
+}
+.image1 img{
+    width:185px;
+    height: 280px;
+object-fit: cover;
+object-position: center;
+}
+.image2 img{
+    position: absolute;
+    border-top-right-radius: calc(375px/2);
+    border-bottom-right-radius: calc(375px/2);
+    width:220px;
+    height:356px;
+    object-fit: cover;
+    object-position:center;
+    overflow: hidden;
+}
+.image3 img{
+    position: absolute;
+    top:2%;
+    width:90%;
+    height: 90%;
+    border-radius:100px ;
+}
+
+.page2{
+    margin-top:-8px;
+    width:100%;
+    height: 100%;
+    background-color:#ffffff;
+    position:absolute;
+}
+.context{
+    position: absolute;
+    bottom:10%;
+    left:5%;
+}
+.context p{
+    color: black;
+    line-height: 1;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size:95px;
+    font-weight: 600;
+}
+.sub-context{
+    position: absolute;
+    bottom: 10%;
+    right:10%;
+}
+.sub-context p{
+    font-size:40px;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 4440;   /* or 500 depending */
+    line-height: 1.2;
+    letter-spacing: 0.02;
+    color: black;
+    
+}
+.sub-context p span{
+    color:white ;
+    background-color: black;
+    line-height: 1.2;
+    padding-top: -3px;
+    padding-left: 2px;
+    padding-right: 2px;
+
+}
+.dinologo img{
+    position: absolute;
+    left:65%;
+    top:3%
+}
